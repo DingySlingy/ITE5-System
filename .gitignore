@@ -1,0 +1,23 @@
+.vs/
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# PHP
+/vendor/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Node (if using Tailwind CLI locally)
+node_modules/
+npm-debug.log*
