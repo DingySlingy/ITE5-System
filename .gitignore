@@ -1,4 +1,5 @@
 .vs/
+/nbproject/
 # Environment / secrets
 .env
 .env.local
